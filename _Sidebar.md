@@ -6,6 +6,7 @@
 * Artifacts: [Accounts]
 * Artifacts: [Activation Record]
 * Artifacts: [Aggregate Dictionary]
+* Artifacts: [App Crash Logs]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -14,3 +15,4 @@
 [Accounts]: https://github.com/abrignoni/iLEAPP/wiki/Accounts
 [Activation Record]: https://github.com/abrignoni/iLEAPP/wiki/Activation-Record
 [Aggregate Dictionary]: https://github.com/abrignoni/iLEAPP/wiki/Aggregate-Dictionary
+[App Crash Logs]: https://github.com/abrignoni/iLEAPP/wiki/App-Crash-Logs
