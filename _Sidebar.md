@@ -1,6 +1,8 @@
 # iLEAPP Guide
 * [Home][home]
-* [Usage][usage]
+* Usage: [CLI]
+* Usage: [GUI]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
-[usage]: https://github.com/abrignoni/iLEAPP/wiki/Usage
+[CLI]: https://github.com/abrignoni/iLEAPP/wiki/Terminal-Command-Line
+[GUI]: https://github.com/abrignoni/iLEAPP/wiki/Terminal-Command-Line
