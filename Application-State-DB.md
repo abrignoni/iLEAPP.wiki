@@ -1,0 +1,1 @@
+https://abrignoni.blogspot.com/2018/12/identifying-installed-and-uninstalled.html
