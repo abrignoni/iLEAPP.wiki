@@ -1,4 +1,4 @@
-# My menu
+# iLEAPP Guide
 * [Home][home]
 * [Usage][usage]
 
