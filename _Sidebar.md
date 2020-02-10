@@ -1,6 +1,6 @@
 # iLEAPP Guide
 * [Home][home]
-* [Pre-Reqs][reqs]
+* [Prereqs][reqs]
 * Usage: [CLI]
 * Usage: [GUI]
 
