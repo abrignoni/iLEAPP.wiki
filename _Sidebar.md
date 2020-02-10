@@ -2,5 +2,5 @@
 * [Home][home]
 * [Usage][usage]
 
-[home]: https://github.com/iLEAPP/wiki/Home
+[home]: https://github.com/abrignoni/iLEAPP/wiki
 [usage]: https://github.com/abrignoni/iLEAPP/wiki/Usage
