@@ -8,6 +8,7 @@
 * Artifacts: [Aggregate Dictionary]
 * Artifacts: [App Crash Logs]
 * Artifacts: [Application State DB]
+* Artifacts: [Bluetooth]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -18,3 +19,4 @@
 [Aggregate Dictionary]: https://github.com/abrignoni/iLEAPP/wiki/Aggregate-Dictionary
 [App Crash Logs]: https://github.com/abrignoni/iLEAPP/wiki/App-Crash-Logs
 [Application State DB]: https://github.com/abrignoni/iLEAPP/wiki/Application-State-DB
+[Bluetooth]: https://github.com/abrignoni/iLEAPP/wiki/Bluetooth
