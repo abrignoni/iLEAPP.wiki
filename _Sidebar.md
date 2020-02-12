@@ -9,6 +9,10 @@
 * Artifacts: [App Crash Logs]
 * Artifacts: [Application State DB]
 * Artifacts: [Bluetooth]
+* Artifacts: [Calendars]
+* Artifacts: [Call History]
+* Artifacts: [Cellular Wireless Info]
+* Artifacts: [DHCP]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -20,3 +24,7 @@
 [App Crash Logs]: https://github.com/abrignoni/iLEAPP/wiki/App-Crash-Logs
 [Application State DB]: https://github.com/abrignoni/iLEAPP/wiki/Application-State-DB
 [Bluetooth]: https://github.com/abrignoni/iLEAPP/wiki/Bluetooth
+[Calendars]: https://github.com/abrignoni/iLEAPP/wiki/Calendars
+[Call History]: https://github.com/abrignoni/iLEAPP/wiki/Call-History
+[Cellular Wireless Info]: https://github.com/abrignoni/iLEAPP/wiki/Cellular-Wireless-Info
+[DHCP]: https://github.com/abrignoni/iLEAPP/wiki/DHCP
