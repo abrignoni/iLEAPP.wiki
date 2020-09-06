@@ -1,1 +1,15 @@
-Bluetooth
+### Artifact: Bluetooth - Other
+* Database location and name: /private/var/containers/Shared/SystemGroup/*GUID*/Library/Database/com.apple.MobileBluetooth.ledevices.other.db
+* Explanation:
+Artifact documents the detection of low energy Bluetooth devices. It includes devices that came in range from the target iOS device. It includes devices that have “sleep mode” and operate in a different band than normal Bluetooth.
+* Screenshot
+<img width="1657" alt="Screen Shot 2020-09-06 at 5 56 57 PM" src="https://user-images.githubusercontent.com/28718987/92336068-d50fbf00-f06a-11ea-9086-0d49b065e4bc.png">
+
+### Artifact: Bluetooth - Paired
+* Database location and name:
+/private/var/containers/Shared/SystemGroup/*GUID*/Library/Database/com.apple.MobileBluetooth.ledevices.paired.db
+* Explanation:
+Artifact documents low energy Bluetooth devices that have been paired with the target iOS device.
+
+### Online references:
+*https://www.cellebrite.com/en/blog/how-to-use-ios-bluetooth-connections-to-solve-crimes-faster/
