@@ -10,6 +10,8 @@ Artifact documents the detection of low energy Bluetooth devices. It includes de
 /private/var/containers/Shared/SystemGroup/*GUID*/Library/Database/com.apple.MobileBluetooth.ledevices.paired.db
 * Explanation:
 Artifact documents low energy Bluetooth devices that have been paired with the target iOS device.
+* Screenshot:
+<img width="1680" alt="Screen Shot 2020-09-07 at 1 22 43 AM" src="https://user-images.githubusercontent.com/28718987/92351034-a9132e80-f0a8-11ea-871d-0390aff73eec.png">
 
 ### Artifact: Bluetooth Paired 
 * Database location and name:
