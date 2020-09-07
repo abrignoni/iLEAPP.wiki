@@ -6,6 +6,7 @@
 * [CLI]
 * [GUI]
 * [HTML Report]
+* [Timeline]
 
 **Artifacts**  
 * [Accounts]
@@ -34,3 +35,4 @@
 [Cellular Wireless Info]: https://github.com/abrignoni/iLEAPP/wiki/Cellular-Wireless-Info
 [DHCP]: https://github.com/abrignoni/iLEAPP/wiki/DHCP
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
+[Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
