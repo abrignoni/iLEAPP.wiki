@@ -6,6 +6,7 @@
 * [CLI]
 * [GUI]
 * [HTML Report]
+* [TSV]
 * [Timeline]
 
 **Artifacts**  
@@ -36,3 +37,4 @@
 [DHCP]: https://github.com/abrignoni/iLEAPP/wiki/DHCP
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
+[TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
