@@ -1,18 +1,22 @@
 # iLEAPP Guide
 * [Home][home]
-* [Prereqs][reqs]
-* Usage: [CLI]
-* Usage: [GUI]
-* Artifacts: [Accounts]
-* Artifacts: [Activation Record]
-* Artifacts: [Aggregate Dictionary]
-* Artifacts: [App Crash Logs]
-* Artifacts: [Application State DB]
-* Artifacts: [Bluetooth]
-* Artifacts: [Calendars]
-* Artifacts: [Call History]
-* Artifacts: [Cellular Wireless Info]
-* Artifacts: [DHCP]
+* [Prereqs][reqs]  
+
+**Usage**
+* [CLI]
+* [GUI]
+
+**Artifacts**  
+* [Accounts]
+* [Activation Record]
+* [Aggregate Dictionary]
+* [App Crash Logs]
+* [Application State DB]
+* [Bluetooth]
+* [Calendars]
+* [Call History]
+* [Cellular Wireless Info]
+* [DHCP]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
