@@ -12,4 +12,4 @@ Artifact documents the detection of low energy Bluetooth devices. It includes de
 Artifact documents low energy Bluetooth devices that have been paired with the target iOS device.
 
 ### Online references:
-*https://www.cellebrite.com/en/blog/how-to-use-ios-bluetooth-connections-to-solve-crimes-faster/
+* https://www.cellebrite.com/en/blog/how-to-use-ios-bluetooth-connections-to-solve-crimes-faster/
