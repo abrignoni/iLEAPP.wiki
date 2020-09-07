@@ -5,6 +5,7 @@
 **Usage**
 * [CLI]
 * [GUI]
+* [HTML Report]
 
 **Artifacts**  
 * [Accounts]
@@ -32,3 +33,4 @@
 [Call History]: https://github.com/abrignoni/iLEAPP/wiki/Call-History
 [Cellular Wireless Info]: https://github.com/abrignoni/iLEAPP/wiki/Cellular-Wireless-Info
 [DHCP]: https://github.com/abrignoni/iLEAPP/wiki/DHCP
+[HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
