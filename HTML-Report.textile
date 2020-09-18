@@ -5,7 +5,7 @@ iLEAPP_Reports_YEAR_MONTH_DAY_DAYOFTHEWEEK_TIME
 Sample output folder:
 <img width="307" alt="Screen Shot 2020-09-18 at 10 22 20 AM" src="https://user-images.githubusercontent.com/28718987/93608798-09ec1200-f999-11ea-8961-bcca072a6eac.png">
 
-Inside the folder there will be additional folders and HTML files. Even though pressing any if the HTML will take you to the HTML report the starting point is named index.html.
+Inside the folder there will be additional folders and HTML files. Even though pressing any of the HTML pages will take you to the HTML report the starting point is named index.html.
 
 <img width="300" alt="Screen Shot 2020-09-18 at 10 27 08 AM" src="https://user-images.githubusercontent.com/28718987/93609196-8848b400-f999-11ea-86ff-8c7912d6fc3d.png">
 
