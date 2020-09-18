@@ -1,0 +1,12 @@
+After processing is completed a collection of tab separated value (TSV) files will be located in the _TSV Exports folder inside the generated report directory.
+
+_TSV Exports folder:
+<img width="314" alt="Screen Shot 2020-09-18 at 3 15 44 PM" src="https://user-images.githubusercontent.com/28718987/93636390-da053480-f9c1-11ea-8e23-b5b6e1e2d4b1.png">
+
+The first line of each TSV file corresponds to the data headers. All lines below it are the parsed artifact data.
+
+Sample TSV export:
+<img width="791" alt="Screen Shot 2020-09-18 at 3 18 14 PM" src="https://user-images.githubusercontent.com/28718987/93636588-2f414600-f9c2-11ea-98a6-27dcd8342e1d.png">
+
+TSV exports are suited for ingestion into other tools for further analysis.
+
