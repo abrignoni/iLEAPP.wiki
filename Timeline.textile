@@ -1,0 +1,8 @@
+After processing is completed a SQLite database containing parsed timestamped will be located in the _Timeline folder within the generated report directory.
+
+_Timeline folder:
+<img width="296" alt="Screen Shot 2020-09-18 at 3 23 14 PM" src="https://user-images.githubusercontent.com/28718987/93637015-e211a400-f9c2-11ea-8c13-58044d8dcf75.png">
+
+The SQLite database provides an easy way to look at artifacts contextually through time. Using SQL it is trivial to produce queries that filter by time or category as needed.
+
+<img width="1210" alt="Screen Shot 2020-09-18 at 3 24 53 PM" src="https://user-images.githubusercontent.com/28718987/93637220-34eb5b80-f9c3-11ea-812a-09adbbeeae22.png">
