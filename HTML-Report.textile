@@ -1,0 +1,34 @@
+After processing is complete go to the selected output location. There you will find a folder named in the following format:
+
+iLEAPP_Reports_YEAR_MONTH_DAY_DAYOFTHEWEEK_TIME
+
+Sample output folder:
+<img width="307" alt="Screen Shot 2020-09-18 at 10 22 20 AM" src="https://user-images.githubusercontent.com/28718987/93608798-09ec1200-f999-11ea-8961-bcca072a6eac.png">
+
+Inside the folder there will be additional folders and HTML files. Even though pressing any if the HTML will take you to the HTML report the starting point is named index.html.
+
+<img width="300" alt="Screen Shot 2020-09-18 at 10 27 08 AM" src="https://user-images.githubusercontent.com/28718987/93609196-8848b400-f999-11ea-86ff-8c7912d6fc3d.png">
+
+The starting index page will look as follows:
+
+<img width="1788" alt="Screen Shot 2020-09-18 at 10 16 07 AM" src="https://user-images.githubusercontent.com/28718987/93609281-a6aeaf80-f999-11ea-9bb7-5b91d871582c.png">
+
+Notice the Case Information section in the center. The default tab has general case information. The other tabs will give you access to the following:
+
+Device details
+
+<img width="550" alt="Screen Shot 2020-09-18 at 10 30 19 AM" src="https://user-images.githubusercontent.com/28718987/93609522-f7bea380-f999-11ea-9c30-ac1612a4348e.png">
+
+Script run log
+
+<img width="1129" alt="Screen Shot 2020-09-18 at 10 32 18 AM" src="https://user-images.githubusercontent.com/28718987/93609763-3d7b6c00-f99a-11ea-9e42-5741391b3d8e.png">
+
+Processed file list
+
+<img width="1423" alt="Screen Shot 2020-09-18 at 10 33 06 AM" src="https://user-images.githubusercontent.com/28718987/93609856-58e67700-f99a-11ea-8c5e-f63424acb536.png">
+
+Notice the left side of the report has all the parsed artifact by category and artifact name. Pressing one of the artifact names will show a grip like structure with the artifact output in the center of the report.
+
+<img width="1788" alt="Screen Shot 2020-09-18 at 10 35 51 AM" src="https://user-images.githubusercontent.com/28718987/93610176-bbd80e00-f99a-11ea-813e-aee4759359c4.png">
+
+Each artifact has a search bar and the columns can be sorted.
