@@ -19,4 +19,4 @@ biplist
 3. If you are running on Linux add the tkinter library as so: sudo apt-get install python3-tk.
 
 If running the binaries provided in the version releases no dependencies are needed. These can be found here:  
-[https://github.com/abrignoni/iLEAPP/releases](https://github.com/abrignoni/iLEAPP/releases)
+"https://github.com/abrignoni/iLEAPP/releases":https://github.com/abrignoni/iLEAPP/releases
