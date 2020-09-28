@@ -1,10 +1,10 @@
 iLEAPP has a terminal/CLI version named ileapp. Contrast with ileapGUI which executes the code via a graphical user interface.
 
-<img width="756" alt="Screen Shot 2020-09-07 at 1 06 56 PM" src="https://user-images.githubusercontent.com/28718987/92408294-0f309d80-f10b-11ea-8954-79f722c8db1f.png">
+<img width="552" alt="Screen Shot 2020-09-28 at 9 05 45 AM" src="https://user-images.githubusercontent.com/28718987/94435997-e0d23b00-0169-11eb-98f9-6635bff925c4.png">
 
 optional arguments:
   -h, --help            show this help message and exit
-  -t {fs,tar,zip,gz}    Input type (fs = extracted to file system folder)
+  -t {fs,tar,zip,gz,itunes}    Input type (fs = extracted to file system folder)
   -o OUTPUT_PATH, --output_path OUTPUT_PATH
                         Output folder path
   -i INPUT_PATH, --input_path INPUT_PATH
