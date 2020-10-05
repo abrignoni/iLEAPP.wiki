@@ -39,4 +39,4 @@
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
-[Bundle ID for App Group & PluginKit directories]:
+[Bundle ID for App Group & PluginKit directories]: https://github.com/abrignoni/iLEAPP/wiki/Bundle-ID-for-App-Group-&-PluginKit-directories
