@@ -32,7 +32,7 @@
 [Aggregate Dictionary]: https://github.com/abrignoni/iLEAPP/wiki/Aggregate-Dictionary
 [App Crash Logs]: https://github.com/abrignoni/iLEAPP/wiki/App-Crash-Logs
 [Application State DB]: https://github.com/abrignoni/iLEAPP/wiki/Application-State-DB
-[Apps iTunes & Bundle Metadata]: 
+[Apps iTunes & Bundle Metadata]: https://github.com/abrignoni/iLEAPP/wiki/Apps---iTunes-&-Bundle-Metadata
 [Bluetooth]: https://github.com/abrignoni/iLEAPP/wiki/Bluetooth
 [Calendars]: https://github.com/abrignoni/iLEAPP/wiki/Calendars
 [Call History]: https://github.com/abrignoni/iLEAPP/wiki/Call-History
