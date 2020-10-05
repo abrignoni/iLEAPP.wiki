@@ -17,11 +17,12 @@
 * [Application State DB]
 * [Apps iTunes & Bundle Metadata]
 * [Bluetooth]
+* [Bundle ID for App Group & PluginKit directories]
 * [Calendars]
 * [Call History]
 * [Cellular Wireless Info]
 * [DHCP]
-* [Bundle ID for App Group & PluginKit directories]
+
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -34,6 +35,7 @@
 [Application State DB]: https://github.com/abrignoni/iLEAPP/wiki/Application-State-DB
 [Apps iTunes & Bundle Metadata]: https://github.com/abrignoni/iLEAPP/wiki/Apps---iTunes-&-Bundle-Metadata
 [Bluetooth]: https://github.com/abrignoni/iLEAPP/wiki/Bluetooth
+[Bundle ID for App Group & PluginKit directories]: https://github.com/abrignoni/iLEAPP/wiki/Bundle-ID-for-App-Group-&-PluginKit-directories
 [Calendars]: https://github.com/abrignoni/iLEAPP/wiki/Calendars
 [Call History]: https://github.com/abrignoni/iLEAPP/wiki/Call-History
 [Cellular Wireless Info]: https://github.com/abrignoni/iLEAPP/wiki/Cellular-Wireless-Info
@@ -41,4 +43,3 @@
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
-[Bundle ID for App Group & PluginKit directories]: https://github.com/abrignoni/iLEAPP/wiki/Bundle-ID-for-App-Group-&-PluginKit-directories
