@@ -2,7 +2,7 @@ iLEAPP utilizes multiple SQL queries from Apollo modules.
 Thanks to Sarah Edwards for her generous work and research.
 
       Copyright (c) 2018-2020 Sarah Edwards (Station X Labs, LLC, 
-      [@iamevltwin](https://twitter.com/iamevltwin), [mac4n6.com](mac4n6.com)). All rights reserved.
+      @iamevltwin, mac4n6.com). All rights reserved.
 
       This software is provided "as is," without warranty of any kind,
       express or implied.  In no event shall the author or contributors
