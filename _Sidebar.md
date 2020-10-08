@@ -1,6 +1,7 @@
 # iLEAPP Guide
 * [Home][home]
-* [Prereqs][reqs]  
+* [Prereqs][reqs]
+* [Licensing][licensing]  
 
 **Usage**
 * [CLI]
@@ -41,5 +42,6 @@
 [Cellular Wireless Info]: https://github.com/abrignoni/iLEAPP/wiki/Cellular-Wireless-Info
 [DHCP]: https://github.com/abrignoni/iLEAPP/wiki/DHCP
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
+[Llicensing]: https://github.com/abrignoni/iLEAPP/wiki/Licensing---Apollo
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
