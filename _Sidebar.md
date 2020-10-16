@@ -22,6 +22,7 @@
 * [Call History]
 * [Cellular Wireless Info]
 * [DHCP]
+* [Photos Metadata]
 
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
@@ -43,3 +44,4 @@
 [HTML Report]: https://github.com/abrignoni/iLEAPP/wiki/HTML-Report
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
+[Photos Metadata]: https://github.com/abrignoni/iLEAPP/wiki/Photos-Metadata
