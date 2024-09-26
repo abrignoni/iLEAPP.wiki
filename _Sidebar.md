@@ -24,6 +24,8 @@
 * [DHCP]
 * [Photos Metadata]
 
+**Developers**
+* [Dev Notes]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -45,3 +47,4 @@
 [Timeline]: https://github.com/abrignoni/iLEAPP/wiki/Timeline
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
 [Photos Metadata]: https://github.com/abrignoni/iLEAPP/wiki/Photos-Metadata
+[Dev Notes]: https://github.com/abrignoni/iLEAPP/wiki/Dev-Notes
