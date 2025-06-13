@@ -1,12 +1,64 @@
 This page documents the official API functions available to artifact module developers in iLEAPP. Use these functions for file access, data parsing, error handling, and common conversions to ensure robust and consistent module behavior.
 
 # Table of Contents
+Some key functions are included in the list below, but there are more available in each of the sections.
+- [Media Management](#media-management)
+  - [`check_in_media(...)`](#check_in_media)
 - [File and Path Utilities](#file-and-path-utilities)
 - [Text and Plist File Reading](#text-and-plist-file-reading)
+  - [`get_txt_file_content(file_path)`](#get_txt_file_contentfile_path)
+  - [`get_plist_file_content(file_path)`](#get_plist_file_contentfile_path)
 - [SQLite Database Utilities](#sqlite-database-utilities)
+  - [`open_sqlite_db_readonly(path)`](#open_sqlite_db_readonlypath)
+  - [`get_sqlite_db_records(path, query, attach_query=none)`](#get_sqlite_db_recordspath-query-attach_querynone)
 - [Timestamp and Date Conversion](#timestamp-and-date-conversion)
 - [Data Formatting and Conversion](#data-formatting-and-conversion)
 - [Miscellaneous Utilities](#miscellaneous-utilities)
+
+# Media Management
+Work with media files types such as images, videos, audio to include in the various artifact output formats.
+
+## check_in_media(...)
+Processes a media file that exists as a standalone file in the extraction. This function finds the file, copies it to the report's media folder, creates the necessary database entries for LAVA, and returns a unique reference ID to be included in your artifact's data row.
+
+### Parameters
+- `artifact_info`: (object) The artifact's metadata object, available within the module.
+- `report_folder`: (string) The path to the report output folder, available within the module.
+- `seeker`: (object) The file seeker object, available within the module.
+- `files_found`: (list) The list of all files found in the extraction, available within the module.
+- `file_path`: (string) The path of the media file you want to process (e.g., `'/Media/PhotoData/Thumbnails/abc/123.jpg'`).
+- `name`: (string) An optional friendly name or description for the media (e.g., "User Profile Picture").
+
+### When to use:
+Use this function when your artifact discovers a **path to a media file** (image, video, audio) that exists as a separate file within the extraction.
+
+### Example:
+```python
+from scripts.ilapfuncs import check_in_media
+
+# Be sure to use the 'media' type in the column header for the media object
+data_headers = ('Message', ('Image', 'media'))
+
+# Assume 'db_row' is a record from a database
+media_path_from_db = db_row['path_to_attachment'] # e.g., '/Attachments/123/image.jpg'
+media_name = db_row['attachment_filename'] # e.g., 'image.jpg'
+
+# process_media will return a media item for your data row
+media_item = check_in_media(
+    artifact_info,
+    report_folder,
+    seeker,
+    files_found,
+    media_path_from_db,
+    name=media_name
+)
+
+# Now add media_ref_id to your data list
+data_list.append((message, media_ref_id))
+```
+
+### Usage:
+- `applicationSnapshots` in [appSnapshots.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/appSnapshots.py) around line 89
 
 # File and Path Utilities
 #### sanitize_file_path(filename, replacement_char='')
