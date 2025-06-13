@@ -19,12 +19,73 @@ This page documents the official API functions available to artifact module deve
 > Finds and returns a file path from a list of found files, optionally skipping files containing a substring.
 
 # Text and Plist File Reading
-#### get_txt_file_content(file_path)
-> Reads a text file and returns its content as a list of lines. Handles errors gracefully.
-#### get_plist_content(data)
-> Loads and parses a plist from bytes. Handles both standard and NSKeyedArchiver plists.
-#### get_plist_file_content(file_path)
-> Loads and parses a plist from a file. Handles both standard and NSKeyedArchiver plists.
+## get_txt_file_content(file_path)
+Reads a text file and returns its content as a list of lines, handling common errors for you.
+
+This function is safer than using Python’s built-in `open()` directly, because it will not crash your module if the file is missing or unreadable—it just returns an empty list and logs the error for you.
+### Parameter
+- `file_path`: (string) path to the local file on disk you wish to read
+
+### When to use:
+- Use this function for all times you need to read a plain text file (such as logs, CSVs, or configuration files) in your artifact module.
+### Example:
+``` python
+from scripts.ilapfuncs import get_txt_file_content
+
+lines = get_txt_file_content('/path/to/somefile.txt')
+for line in lines:
+    print(line)
+```
+### Usage:
+- `appConduit` in [appConduit.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/appConduit.py) around line 46
+
+## get_plist_content(data)
+Parses property list (plist) data from a bytes object, handling both standard and NSKeyedArchiver plists.  
+This function is safer than using `plistlib.loads()` directly, because it will not crash your module if the data is invalid or malformed—it just returns an empty dictionary and logs the error for you.
+
+### Parameter
+- `data`: (bytes) the raw plist data you want to parse (for example, data extracted from a SQLite database BLOB field or another binary source)
+
+### When to use:
+-Use this function when you have plist data that is not stored as a standalone file, but instead is embedded inside another file or database (such as a BLOB column in SQLite, or a binary field in another format).  
+-If you have a path to a standalone plist file on disk, use [`get_plist_file_content(file_path)`](#get_plist_file_contentfile_path) instead.
+
+### Example:
+```python
+from scripts.ilapfuncs import get_plist_content
+
+# Suppose you have extracted a BLOB from a SQLite database:
+blob_data = some_sqlite_row['blob_column']
+plist_data = get_plist_content(blob_data)
+for key, val in plist_data.items():
+    print(f'key: {key}; value: {val}')
+```
+
+### Usage:
+- `iCloudDriveSharedFiles` in [filesApp.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/filesApp.py) around like 343
+
+## get_plist_file_content(file_path)
+Reads and parses a property list (plist) file from the local filesystem, handling both standard and NSKeyedArchiver plists.  
+This function is safer than using Python’s built-in `open()` and `plistlib` directly, because it will not crash your module if the file is missing, unreadable, or malformed—it just returns an empty dictionary and logs the error for you.
+
+### Parameter
+- `file_path`: (string) path to the local plist file on disk you wish to read
+
+### When to use:
+- Use this function whenever you need to read and parse a standalone plist file that exists on disk (for example, files ending in `.plist` found in iOS backups or app directories).  
+- If you have plist data stored as a binary blob inside a database or another file (not as a standalone file), use [`get_plist_content(data)`](#get_plist_contentdata) instead.
+
+### Example:
+```python
+from scripts.ilapfuncs import get_plist_file_content
+
+plist_data = get_plist_file_content('/path/to/somefile.plist')
+for key, val in plist_data.items():
+    print(f'key: {key}; value: {val}')
+```
+
+### Usage:
+- `appleLocationd` in [appleLocationd.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/appleLocationd.py) around line 24
 
 # SQLite Database Utilities
 #### get_sqlite_db_path(path)
