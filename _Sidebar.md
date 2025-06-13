@@ -26,6 +26,7 @@
 
 **Developers**
 * [Dev Notes]
+* [Artifact Module API]
 
 [home]: https://github.com/abrignoni/iLEAPP/wiki
 [reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
@@ -48,3 +49,4 @@
 [TSV]: https://github.com/abrignoni/iLEAPP/wiki/Tab-Separated-Value-Reports
 [Photos Metadata]: https://github.com/abrignoni/iLEAPP/wiki/Photos-Metadata
 [Dev Notes]: https://github.com/abrignoni/iLEAPP/wiki/Dev-Notes
+[Artifact Module API]: https://github.com/abrignoni/iLEAPP/wiki/Artifact-Module-API
