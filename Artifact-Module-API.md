@@ -41,10 +41,6 @@ media_name = db_row['attachment_filename'] # e.g., 'image.jpg'
 
 # process_media will return a media item for your data row
 media_item = check_in_media(
-    artifact_info,
-    report_folder,
-    seeker,
-    files_found,
     media_path_from_db,
     name=media_name
 )
