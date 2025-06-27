@@ -22,12 +22,8 @@ Work with media files types such as images, videos, audio to include in the vari
 Processes a media file that exists as a standalone file in the extraction. This function finds the file, copies it to the report's media folder, creates the necessary database entries for LAVA, and returns a unique reference ID to be included in your artifact's data row.
 
 ### Parameters
-- `artifact_info`: (object) The artifact's metadata object, available within the module.
-- `report_folder`: (string) The path to the report output folder, available within the module.
-- `seeker`: (object) The file seeker object, available within the module.
-- `files_found`: (list) The list of all files found in the extraction, available within the module.
 - `file_path`: (string) The path of the media file you want to process (e.g., `'/Media/PhotoData/Thumbnails/abc/123.jpg'`).
-- `name`: (string) An optional friendly name or description for the media (e.g., "User Profile Picture").
+- `name`: (string) An **optional** friendly name or description for the media (e.g., "User Profile Picture").
 
 ### When to use:
 Use this function when your artifact discovers a **path to a media file** (image, video, audio) that exists as a separate file within the extraction.
