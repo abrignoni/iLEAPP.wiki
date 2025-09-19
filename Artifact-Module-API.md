@@ -52,6 +52,43 @@ data_list.append((message, media_ref_id))
 ### Usage:
 - `applicationSnapshots` in [appSnapshots.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/appSnapshots.py) around line 89
 
+## check_in_embedded_media(...)
+Processes media content that is embedded within another file (e.g., a database BLOB). This function saves the raw media data to a file in the report's media folder, creates the necessary database entries for LAVA, and returns a unique reference ID to be included in your artifact's data row.
+
+### Parameters
+- `source_file`: (string) The path of the file where the embedded media was found (e.g., a database file path).
+- `data`: (bytes) The raw byte content of the media file.
+- `name`: (string) An **optional** friendly name or description for the media.
+
+### When to use:
+Use this function when your artifact discovers media content stored directly inside another file (like a database BLOB), rather than as a standalone file in the extraction.
+
+### Example:
+```python
+from scripts.ilapfuncs import check_in_embedded_media, get_file_path
+
+# Be sure to use the 'media' type in the column header for the media object
+data_headers = ('Message', ('Attachment', 'media'))
+
+# Assume 'db_row' is a record from a database with a BLOB column
+media_data = db_row['attachment_blob'] # e.g., b'\xff\xd8\xff\xe0...'
+media_name = db_row['attachment_filename'] # e.g., 'photo.jpg'
+db_path = get_file_path(files_found, 'database.sqlite')
+
+# check_in_embedded_media will return a media item for your data row
+media_item = check_in_embedded_media(
+    db_path,
+    media_data,
+    name=media_name
+)
+
+# Now add media_item to your data list
+data_list.append((message, media_item))
+```
+
+### Usage:
+- `addressBook` in [discordChats.py](https://github.com/abrignoni/iLEAPP/blob/main/scripts/artifacts/addressBook.py) around line 190
+
 # File and Path Utilities
 #### sanitize_file_path(filename, replacement_char='')
 > Removes illegal characters from file paths (for Windows compatibility).
