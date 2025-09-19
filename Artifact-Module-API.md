@@ -19,6 +19,8 @@ Some key functions are included in the list below, but there are more available 
 # Media Management
 Work with media files types such as images, videos, audio to include in the various artifact output formats.
 
+> **Important Note:** When a column in `data_headers` is designated for media (e.g., `('Image', 'media')`), the corresponding value in your `data_list` **must** be the reference ID returned from either the `check_in_media()` or `check_in_embedded_media()` function. Directly inserting file paths or other data into a media column will result in errors during the report generation process. These functions handle the necessary file copying and database entries to ensure media is correctly processed and displayed.
+
 ## check_in_media(...)
 Processes a media file that exists as a standalone file in the extraction. This function finds the file, copies it to the report's media folder, creates the necessary database entries for LAVA, and returns a unique reference ID to be included in your artifact's data row.
 
