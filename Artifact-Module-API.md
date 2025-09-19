@@ -4,6 +4,7 @@ This page documents the official API functions available to artifact module deve
 Some key functions are included in the list below, but there are more available in each of the sections.
 - [Media Management](#media-management)
   - [`check_in_media(...)`](#check_in_media)
+  - [`check_in_embedded_media(...)`](#check_in_embedded_media)
 - [File and Path Utilities](#file-and-path-utilities)
 - [Text and Plist File Reading](#text-and-plist-file-reading)
   - [`get_txt_file_content(file_path)`](#get_txt_file_contentfile_path)
